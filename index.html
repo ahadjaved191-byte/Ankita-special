@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You Ankita</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <style>
+        body { margin: 0; background: #0b1026; color: white; font-family: 'Arial', sans-serif; text-align: center; }
+        .container { padding: 40px 20px; max-width: 400px; margin: auto; }
+        .card { background: #fff5f5; color: #333; border-radius: 20px; padding: 25px; margin-bottom: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); animation: slideIn 1s ease-out; }
+        h1 { color: #d63384; font-size: 22px; margin-bottom: 10px; }
+        .cat-img { width: 100%; border-radius: 15px; margin: 15px 0; }
+        .btn { background: #ff4757; color: white; padding: 15px 30px; border: none; border-radius: 30px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 20px; box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4); }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .note { font-style: italic; font-size: 14px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>HAPPY NEW YEAR ANKITA! 🌸</h1>
+            <p>Thanks for being a special part of my 2025. Let's make 2026 amazing!</p>
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJndXJreHk5bm9pNHR6bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/mlvseq9nOe4A8/giphy.gif" class="cat-img">
+            <p class="note">Made with care just for you ✨</p>
+        </div>
+        
+        <div class="card" style="background: #fff;">
+            <h3 style="color: #ff4757;">2026 Wishlist</h3>
+            <p>✅ More Smiles<br>✅ Great Adventures<br>✅ Endless Happiness</p>
+            <button class="btn" onclick="celebrate()">TAP FOR SURPRISE 🎁</button>
+        </div>
+    </div>
+
+    <script>
+        function celebrate() {
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+        }
+        // Auto-start confetti
+        setTimeout(celebrate, 1000);
+    </script>
+</body>
+</html>
